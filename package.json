@@ -1,0 +1,19 @@
+{
+  "name": "hamam",
+  "productName": "Hamam",
+  "version": "1.0.0",
+  "description": "A pixel art Cairo rooftop wallpaper with a flock of pigeons that fly to your music. Intel Mac (x64) build.",
+  "main": "boot.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "icons": "node tools/make-icons.js",
+    "package": "node tools/make-icons.js && electron-packager . Hamam --platform=darwin --arch=x64 --out=dist --overwrite --icon=build/icon.icns --app-bundle-id=com.hamam.hamam --extend-info=build/extra-info.plist --ignore=\"^/dist\" --ignore=\"^/tools\" --ignore=\"^/scripts\" --ignore=\"^/build\" --ignore=\"^/test\" --ignore=\"\\.md$\"",
+    "sign": "bash scripts/sign.sh",
+    "install-app": "bash scripts/install.sh"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.7.0"
+  }
+}

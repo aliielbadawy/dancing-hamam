@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>LSUIElement</key>
+  <true/>
+  <key>LSMinimumSystemVersion</key>
+  <string>14.2</string>
+  <key>NSSupportsAutomaticGraphicsSwitching</key>
+  <true/>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>Hamam listens to the music playing on your Mac so the pigeons can fly on the beat. Nothing is recorded or saved.</string>
+  <key>NSScreenCaptureUsageDescription</key>
+  <string>macOS groups system audio with screen recording. Hamam only uses the sound so the pigeons can fly to your music. Nothing is recorded or saved.</string>
+  <key>LSApplicationCategoryType</key>
+  <string>public.app-category.entertainment</string>
+</dict>
+</plist>
