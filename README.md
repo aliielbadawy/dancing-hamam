@@ -1,4 +1,4 @@
-# Hamam for Intel Macs
+# Dancing Hamam
 
 A pixel art Cairo rooftop at sunset that replaces your wallpaper: a wooden pigeon tower (gheya), a flock of pigeons that perch, peck, take little flights and scatter from your cursor, a street cat, and formations flown on the beat of whatever music is playing.
 
